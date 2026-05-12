@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://do7htx4sqmcnh"]
+
+[ext_resource type="AudioStream" uid="uid://q73mtf78d7cd" path="res://player/overworld.wav" id="1_vlsbd"]
+
+[node name="Music" type="AudioStreamPlayer"]
+process_mode = 1
+stream = ExtResource("1_vlsbd")
+volume_db = -3.0
+autoplay = true
